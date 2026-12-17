@@ -23,6 +23,10 @@
     "./nextjs": "./dist/nextjs.js"
   },
   "type": "module",
+  "sideEffects": [
+    "./dist/gsap.js",
+    "./dist/gsap/registerPlugins.js"
+  ],
   "files": [
     "dist/**/*",
     "README.md"
