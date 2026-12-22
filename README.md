@@ -46,6 +46,10 @@ to `@mediamonks/react-kit`; both are optional peer dependencies.
   `useExposeAnimation`, `useExposedAnimation`, `useExposedAnimations`, `useScrollAnimation`
   (`scroll()`), `getAnimation` and `animations`
 
+Importing anything from the GSAP entry registers ScrollTrigger. `useFlip` registers Flip and
+`SplitTextWrapper` registers SplitText, so those two are only in a bundle that uses them. When you
+use Flip or SplitText yourself, register them with `gsap.registerPlugin`.
+
 The hooks both entries have share their names and arguments, so code differs only in its import path
 and the animation type (`gsap.core.Animation` or Motion's `AnimationPlaybackControls`).
 
